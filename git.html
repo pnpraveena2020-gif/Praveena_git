@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Website</title>
+
+<style>
+
+body{
+background: linear-gradient(to right,#6dd5ed,#2193b0);
+font-family: Arial;
+text-align:center;
+margin-top:150px;
+}
+
+.box{
+background:white;
+padding:40px;
+width:350px;
+margin:auto;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+button{
+background:#2193b0;
+color:white;
+border:none;
+padding:12px 25px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+#name{
+margin-top:20px;
+font-size:25px;
+color:black;
+display:none;
+}
+
+</style>
+
+<script>
+
+function showName(){
+document.getElementById("name").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Hello 👋</h1>
+
+<button onclick="showName()">Welcome</button>
+
+<p id="name">This is Praveena</p>
+
+</div>
+
+</body>
+</html>
